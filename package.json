@@ -17,7 +17,7 @@
     "@mui/material": "^5.14.0",
     "@mui/styled-engine": "^5.13.2",
     "@mui/styles": "^5.14.0",
-    "@tauri-apps/api": "^1.4.0",
+    "@tauri-apps/api": "^2.13.0",
     "color": "^4.2.3",
     "react": "^18.2.0",
     "react-color": "^2.19.3",
@@ -30,7 +30,7 @@
     "tauri-react": "^0.1.0"
   },
   "devDependencies": {
-    "@tauri-apps/cli": "^1.4.0",
+    "@tauri-apps/cli": "^2.13.0",
     "@types/react": "^18.0.15",
     "@types/react-dom": "^18.0.6",
     "@vitejs/plugin-react": "^3.0.0",

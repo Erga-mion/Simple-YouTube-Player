@@ -1,7 +1,6 @@
 import { useRef, useState, useEffect } from "react";
 import { createTheme } from '@mui/material/styles';
 import { ThemeProvider } from '@mui/material/styles';
-import { invoke } from "@tauri-apps/api/tauri";
 import DisplayTrack from "./components/DisplayTrack";
 import Controls from "./components/Controls";
 import TopBar from "./components/TopBar";
